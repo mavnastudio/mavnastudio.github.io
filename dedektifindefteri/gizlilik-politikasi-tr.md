@@ -27,6 +27,9 @@ Uygulama, cihazınızda yalnızca kendi klasöründe şunları saklar:
   vakanın adı, başladığı zaman, her bulmacada geçen süre, yanlış deneme ve alınan ipucu
   sayısı, final denemeleri, hikâyeyi okumaya ayrılan süre ve kapanış ekranındaki sorulara
   verdiğiniz cevaplar. Uygulama bunları hiçbir yere göndermez
+- **İlerleme:** sürmekte olan vakada çözdüğünüz bulmacalar, defterinize yazılanlar, açık
+  bulmacadaki işaretleriniz, aldığınız ipuçları ve geçen süre; bitirdiğiniz vakalar. Uygulamaya
+  döndüğünüzde kaldığınız yerden sürmeniz içindir. Uygulama bunları hiçbir yere göndermez
 - **Görünüm seçimi (yalnız test sürümlerinde):** ayarlar ekranındaki geliştirme seçeneklerinden
   seçtiğiniz sunum biçimi
 

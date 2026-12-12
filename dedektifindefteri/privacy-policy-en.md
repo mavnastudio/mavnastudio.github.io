@@ -28,6 +28,9 @@ The App keeps the following on your device, in its own folder only:
   case's name, when it started, the time spent on each puzzle, the number of wrong attempts
   and hints taken, your final attempts, the time spent reading the story and your answers to
   the questions on the closing screen. The App does not send them anywhere
+- **Progress** — in the case you are playing: the puzzles you solved, what is written in your
+  notebook, your marks in the open puzzle, the hints you took and the time spent; and the cases
+  you finished. It lets you continue where you left off. The App does not send it anywhere
 - **Display choice (test versions only)** — the presentation style chosen in the development
   options on the settings screen
 
